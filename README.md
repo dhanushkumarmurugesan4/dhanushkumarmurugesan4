@@ -20,31 +20,51 @@
 
 ---
 
+
 ## 🚀 Featured Projects
 
-### 🔹 [Project Name 1](https://github.com/yourusername/project1)
-> Short one-line description of what it does and the problem it solves.
+### 🧠 GraphMind AI — GraphRAG-Powered Knowledge Intelligence System
 
-**Tech:** Python · PyTorch · LangChain · FastAPI
-**Highlights:** e.g. "Built a RAG-based chatbot achieving 92% retrieval accuracy on custom docs"
+An AI-powered document intelligence platform that transforms unstructured documents into interconnected knowledge graphs, enabling context-aware question answering and intelligent information retrieval.
+
+**Key Features:**
+- Document ingestion, text extraction, chunking, and embedding generation.
+- Automated knowledge graph generation through entity and relationship extraction.
+- GraphRAG-based retrieval combining semantic search with graph-based relationships.
+- Context-aware question answering using Large Language Models.
+- Interactive knowledge graph visualization for exploring document relationships.
+- Persistent storage and document management using Supabase.
+
+**Tech Stack:**
+
+`Python` `GraphRAG` `LLMs` `Embeddings` `Knowledge Graphs` `Vector Search` `FastAPI` `React` `Supabase`
+
+**Core Concepts:** Retrieval-Augmented Generation, Semantic Search, Knowledge Graphs, Prompt Engineering, Context-Aware Generation.
+
+🔗 [GitHub Repository](YOUR_GRAPHMIND_GITHUB_URL) | [Live Demo](YOUR_GRAPHMIND_DEMO_URL)
 
 ---
 
-### 🔹 [Project Name 2](https://github.com/yourusername/project2)
-> Short one-line description of what it does and the problem it solves.
+### 🛒 AgentCart — Agentic AI Product Recommendation System
 
-**Tech:** TensorFlow · Docker · AWS
-**Highlights:** e.g. "Deployed a real-time object detection pipeline processing 30 FPS on edge devices"
+An intelligent shopping assistant designed to automate product discovery, comparison, and personalized recommendations using AI agents and product information from online platforms.
 
----
+**Key Features:**
+- AI-powered agents for product discovery, analysis, and recommendation.
+- Natural language understanding of user requirements and budget constraints.
+- Automated product search across online platforms.
+- Intelligent product comparison based on pricing, specifications, and ratings.
+- Personalized recommendations for laptops, smartphones, and monitors.
+- Interactive frontend with an AI-powered recommendation backend.
 
-### 🔹 [Project Name 3](https://github.com/yourusername/project3)
-> Short one-line description of what it does and the problem it solves.
+**Tech Stack:**
 
-**Tech:** Hugging Face · Streamlit
-**Highlights:** e.g. "Fine-tuned an LLM for domain-specific summarization, cutting review time by 40%"
+`Python` `Agentic AI` `LLMs` `FastAPI` `React` `Web Search` `REST APIs`
 
-> 💡 *Tip: Pin these repos on your GitHub profile so they show up as cards above this README.*
+**Core Concepts:** AI Agents, Tool Calling, Workflow Automation, Product Ranking, Recommendation Systems, Prompt Engineering.
+
+🔗 [GitHub Repository](YOUR_AGENTCART_GITHUB_URL) | [Live Demo](YOUR_AGENTCART_DEMO_URL)
+
 
 ---
 
