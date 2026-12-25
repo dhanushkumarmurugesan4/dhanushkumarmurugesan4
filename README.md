@@ -41,7 +41,7 @@ An AI-powered document intelligence platform that transforms unstructured docume
 
 **Core Concepts:** Retrieval-Augmented Generation, Semantic Search, Knowledge Graphs, Prompt Engineering, Context-Aware Generation.
 
-🔗 [GitHub Repository](YOUR_GRAPHMIND_GITHUB_URL) | [Live Demo](YOUR_GRAPHMIND_DEMO_URL)
+🔗 [GitHub Repository](YOUR_GRAPHMIND_GITHUB_URL) | [Live Demo](https://graph-mind-ai.vercel.app/)
 
 ---
 
