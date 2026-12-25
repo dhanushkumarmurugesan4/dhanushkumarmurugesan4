@@ -14,7 +14,7 @@ An agentic GraphRAG platform for citation-backed, multi-hop question answering.
 
 `Python` `FastAPI` `LangGraph` `Supabase` `pgvector` `Gemini` `NetworkX` `React`
 
-### [AgentCart](PASTE_AGENTCART_LINK_HERE)
+### [AgentCart]([PASTE_AGENTCART_LINK_HERE](https://github.com/dhanushkumarmurugesan4/Agentcart))
 A multi-agent system that researches and recommends products.
 - Four agents: requirement analysis, research, recommendation and verification
 - Weighted scoring, deduplication and caching
