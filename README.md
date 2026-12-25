@@ -6,7 +6,7 @@ I’m a final-year B.Tech student at Sri Shakthi Institute of Engineering and Te
 
 ## 🚀 Featured Projects
 
-### [GraphMind AI]([PASTE_GRAPHMIND_LINK_HERE](https://github.com/dhanushkumarmurugesan4/GraphMind-AI))
+### [GraphMind AI](https://github.com/dhanushkumarmurugesan4/GraphMind-AI)
 An agentic GraphRAG platform for citation-backed, multi-hop question answering.
 - Combines Vector RAG, GraphRAG and Hybrid RAG
 - Uses a LangGraph multi-agent workflow to route, retrieve, generate and verify
@@ -14,7 +14,7 @@ An agentic GraphRAG platform for citation-backed, multi-hop question answering.
 
 `Python` `FastAPI` `LangGraph` `Supabase` `pgvector` `Gemini` `NetworkX` `React`
 
-### [AgentCart]([PASTE_AGENTCART_LINK_HERE](https://github.com/dhanushkumarmurugesan4/Agentcart))
+### [AgentCart](https://github.com/dhanushkumarmurugesan4/Agentcart)
 A multi-agent system that researches and recommends products.
 - Four agents: requirement analysis, research, recommendation and verification
 - Weighted scoring, deduplication and caching
