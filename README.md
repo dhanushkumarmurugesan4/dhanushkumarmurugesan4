@@ -6,7 +6,7 @@ I’m a final-year B.Tech student at Sri Shakthi Institute of Engineering and Te
 
 ## 🚀 Featured Projects
 
-### [GraphMind AI](PASTE_GRAPHMIND_LINK_HERE)
+### [GraphMind AI]([PASTE_GRAPHMIND_LINK_HERE](https://github.com/dhanushkumarmurugesan4/GraphMind-AI))
 An agentic GraphRAG platform for citation-backed, multi-hop question answering.
 - Combines Vector RAG, GraphRAG and Hybrid RAG
 - Uses a LangGraph multi-agent workflow to route, retrieve, generate and verify
